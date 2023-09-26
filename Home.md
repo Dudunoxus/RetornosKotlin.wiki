@@ -10,13 +10,13 @@
       olaMundo
       olaMundo
       olaMundo
-}
+      }
 
 * Dessa forma, sera exibido varios "Ola mundo" sem a necessidade de sempre mostras println varias vezes separadamente. Agora, vamos dar Bem vindo para o usuario que esta utilizando o programa.É facil, destacamos a funçao e a nomeamos, colocamos tambem a mensagem destinada para ser utilizada no retorno. No meu caso, irei utilizar o nome "bemV".
 
        fun bemV(nome: String) {
        println("bem vindo" + nome)
-}
+       }
 
 * O nome que sera somado estara na parte de retornos, entao desça a tela para dar uma funcionalidade para ela, antes que voce se esqueça! E é algo bem simples de ser feito, coloque o nome da variavel e em seguida de um nome.
 
@@ -49,7 +49,7 @@
 
         fun incremento(x: Int): Int) {
         return ( x + 1 )
-}
+        }
 
 * descemos novamente ate os retonos e la adiocionamos o valor que sera adicionadao a soma
 
